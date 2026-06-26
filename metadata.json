@@ -1,0 +1,186 @@
+{
+  "toolscriptVersion": "1.0.0",
+  "version": "43.0.9",
+  "pageUuid": "ac1032d0-2b4b-11f0-9673-0fc0ca55f4ad",
+  "appTemplate": {
+    "urlFragmentDefinitions": [
+      {
+        "ordered": [
+          {
+            "name": "searchTerm"
+          },
+          {
+            "value": "{{.value}}"
+          }
+        ]
+      },
+      {
+        "ordered": [
+          {
+            "name": "filters"
+          },
+          {
+            "value": "{{ .value ? btoa(JSON.stringify(.value)) : null}}"
+          }
+        ]
+      },
+      {
+        "ordered": [
+          {
+            "name": "dateFrom"
+          },
+          {
+            "value": "{{ .value.start}}"
+          }
+        ]
+      },
+      {
+        "ordered": [
+          {
+            "name": "dateTo"
+          },
+          {
+            "value": "{{ .value.end}}"
+          }
+        ]
+      }
+    ],
+    "mobileAppSettings": {
+      "object": {
+        "mobileOfflineModeEnabled": false,
+        "mobileOfflineModeDelaySync": false,
+        "displaySetting": {
+          "object": {
+            "landscapeMode": false,
+            "tabletMode": false
+          }
+        }
+      }
+    },
+    "appMaxWidth": "1560px",
+    "inAppRetoolPillAppearance": "HIDE_MENU",
+    "experimentalFeatures": {
+      "object": {
+        "sourceControlTemplateDehydration": false
+      }
+    },
+    "pageCodeFolders": {
+      "object": {
+        "queryStats": {
+          "array": []
+        },
+        "query_stats": {
+          "array": []
+        },
+        "queryGAStats": {
+          "array": []
+        },
+        "chkShowBreakdown": {
+          "array": []
+        },
+        "scoreTable": {
+          "array": []
+        },
+        "queryTopQueries": {
+          "array": []
+        },
+        "stats": {
+          "array": []
+        },
+        "statsContainer": {
+          "array": []
+        },
+        "tableQueries": {
+          "array": []
+        },
+        "iconTextQueries": {
+          "array": []
+        },
+        "init": {
+          "array": []
+        },
+        "shareFilters": {
+          "array": []
+        },
+        "restoreFilters": {
+          "array": []
+        },
+        "storedFilters": {
+          "array": []
+        },
+        "sharedFilters": {
+          "array": []
+        },
+        "_shareFilters": {
+          "array": []
+        },
+        "_restoreFilters": {
+          "array": []
+        },
+        "dateRange": {
+          "array": []
+        },
+        "sharedDates": {
+          "array": []
+        },
+        "sharedFrom": {
+          "array": []
+        },
+        "sharedTo": {
+          "array": []
+        }
+      }
+    },
+    "notificationsSettings": {
+      "object": {
+        "globalQueryShowFailureToast": true,
+        "globalQueryShowSuccessToast": false,
+        "globalQueryToastDuration": 4.5
+      }
+    },
+    "pageLoadValueOverrides": [
+      {
+        "ordered": [
+          {
+            "name": ".value"
+          },
+          {
+            "value": "{{ urlparams.hash.searchTerm ? urlparams.hash.searchTerm : \"\" }}"
+          }
+        ]
+      },
+      {
+        "ordered": [
+          {
+            "name": ".value"
+          },
+          {
+            "value": "{{ urlparams.hash.filters ? JSON.parse(atob(urlparams.hash.filters)) : null }}"
+          }
+        ]
+      },
+      {
+        "ordered": [
+          {
+            "name": ".value"
+          },
+          {
+            "value": "{{ urlparams.hash.dateFrom ? urlparams.hash.dateFrom : null }}"
+          }
+        ]
+      },
+      {
+        "ordered": [
+          {
+            "name": ".value"
+          },
+          {
+            "value": "{{ urlparams.hash.dateTo ? urlparams.hash.dateTo : null }}"
+          }
+        ]
+      }
+    ],
+    "isFetching": true,
+    "version": "3.334.0"
+  }
+}

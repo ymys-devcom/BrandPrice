@@ -1,0 +1,134 @@
+{
+  "button3": {
+    "rowGroup": "footer",
+    "subcontainer": "modalTasks",
+    "col": 6,
+    "height": 1
+  },
+  "button6": {
+    "container": "container5",
+    "subcontainer": "5198b",
+    "row": 0.2,
+    "col": 11,
+    "height": 1,
+    "width": 1,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "buttonCreate": {
+    "rowGroup": "footer",
+    "subcontainer": "modalTasks",
+    "col": 3,
+    "height": 1
+  },
+  "checkboxGroup1": {
+    "subcontainer": "modalTasks",
+    "height": 2.4,
+    "width": 12
+  },
+  "container5": {
+    "row": 2,
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "containerTitle5": {
+    "container": "container5",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12
+  },
+  "containerTitle6": {
+    "row": 1,
+    "height": 0.6,
+    "width": 12
+  },
+  "mainmenu1": {
+    "height": 0.4,
+    "width": 12
+  },
+  "modalCloseButton1": {
+    "rowGroup": "header",
+    "subcontainer": "modalTasks",
+    "col": 9,
+    "height": 1
+  },
+  "modalTitle1": {
+    "rowGroup": "header",
+    "subcontainer": "modalTasks",
+    "height": 0.6,
+    "width": 9
+  },
+  "quickSearch": {
+    "row": 2.6,
+    "height": 0.2,
+    "width": 12
+  },
+  "radioGroup1": {
+    "container": "container5",
+    "subcontainer": "5198b",
+    "height": 2.4,
+    "width": 2,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "spacer1": {
+    "row": 0.4,
+    "height": 0.6,
+    "width": 12
+  },
+  "spacer2": {
+    "row": 1.6,
+    "height": 0.4,
+    "width": 12
+  },
+  "spacer3": {
+    "row": 2.2,
+    "height": 0.4,
+    "width": 12
+  },
+  "spacer4": {
+    "row": 2.8,
+    "height": 0.2,
+    "width": 12
+  },
+  "table1": {
+    "row": 3,
+    "height": 1,
+    "width": 12
+  },
+  "textArea4": {
+    "container": "container5",
+    "subcontainer": "5198b",
+    "col": 2,
+    "height": 1,
+    "width": 9,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  }
+}

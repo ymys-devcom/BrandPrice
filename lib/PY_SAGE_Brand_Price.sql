@@ -1,0 +1,1 @@
+call frSelectBrandPrices({{ filterValues }});
